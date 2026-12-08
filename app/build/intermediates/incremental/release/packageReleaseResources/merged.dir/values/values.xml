@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#D4B878</color>
+    <color name="black">#101110</color>
+    <color name="dark_grey">#1E1E1E</color>
+    <color name="grey">#92958F</color>
+    <color name="surface">#20221F</color>
+    <color name="white">#F5F5F2</color>
+    <string name="app_name">Launcher</string>
+    <string name="favorite_mark">★</string>
+    <string name="pin_hint">Long-press an app to add or remove a favorite</string>
+    <string name="search_hint">Search your apps</string>
+    <string name="search_icon">⌕</string>
+    <string name="your_apps">YOUR APPS</string>
+    <style name="Theme.Launcher" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/black</item>
+        <item name="android:statusBarColor">@color/black</item>
+        <item name="android:navigationBarColor">@color/black</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowFullscreen">false</item>
+    </style>
+</resources>

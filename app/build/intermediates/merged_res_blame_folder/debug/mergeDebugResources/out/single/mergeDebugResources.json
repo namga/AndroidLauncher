@@ -1,0 +1,90 @@
+[
+    {
+        "merged": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-debug-25:\\drawable_wallpaper_aurora.xml.flat",
+        "source": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-main-27:\\drawable\\wallpaper_aurora.xml"
+    },
+    {
+        "merged": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-debug-25:\\drawable_wallpaper_fog.xml.flat",
+        "source": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-main-27:\\drawable\\wallpaper_fog.xml"
+    },
+    {
+        "merged": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-debug-25:\\drawable-nodpi_wallpaper_moonsea.jpg.flat",
+        "source": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-main-27:\\drawable-nodpi\\wallpaper_moonsea.jpg"
+    },
+    {
+        "merged": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-debug-25:\\drawable-nodpi_wallpaper_sunset.png.flat",
+        "source": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-main-27:\\drawable-nodpi\\wallpaper_sunset.png"
+    },
+    {
+        "merged": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-debug-25:\\mipmap-anydpi-v26_ic_launcher_ember.xml.flat",
+        "source": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-main-27:\\mipmap-anydpi-v26\\ic_launcher_ember.xml"
+    },
+    {
+        "merged": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-debug-25:\\drawable_wallpaper_forest.xml.flat",
+        "source": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-main-27:\\drawable\\wallpaper_forest.xml"
+    },
+    {
+        "merged": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-debug-25:\\drawable_wallpaper_violet.xml.flat",
+        "source": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-main-27:\\drawable\\wallpaper_violet.xml"
+    },
+    {
+        "merged": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-debug-25:\\mipmap-anydpi-v26_ic_launcher_ocean.xml.flat",
+        "source": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-main-27:\\mipmap-anydpi-v26\\ic_launcher_ocean.xml"
+    },
+    {
+        "merged": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-debug-25:\\layout_activity_settings.xml.flat",
+        "source": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-main-27:\\layout\\activity_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-debug-25:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-main-27:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-debug-25:\\drawable_wallpaper_lunar.xml.flat",
+        "source": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-main-27:\\drawable\\wallpaper_lunar.xml"
+    },
+    {
+        "merged": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-debug-25:\\drawable-nodpi_wallpaper_blue_mist_forest.jpg.flat",
+        "source": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-main-27:\\drawable-nodpi\\wallpaper_blue_mist_forest.jpg"
+    },
+    {
+        "merged": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-debug-25:\\drawable_ic_launcher_foreground_ocean.xml.flat",
+        "source": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-main-27:\\drawable\\ic_launcher_foreground_ocean.xml"
+    },
+    {
+        "merged": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-debug-25:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-main-27:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-debug-25:\\layout_item_app.xml.flat",
+        "source": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-main-27:\\layout\\item_app.xml"
+    },
+    {
+        "merged": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-debug-25:\\drawable_search_background.xml.flat",
+        "source": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-main-27:\\drawable\\search_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-debug-25:\\drawable-nodpi_wallpaper_moonwave.jpg.flat",
+        "source": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-main-27:\\drawable-nodpi\\wallpaper_moonwave.jpg"
+    },
+    {
+        "merged": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-debug-25:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-main-27:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-debug-25:\\drawable-nodpi_wallpaper_starfall.jpg.flat",
+        "source": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-main-27:\\drawable-nodpi\\wallpaper_starfall.jpg"
+    },
+    {
+        "merged": "com.example.launcher.app-debug-25:/layout_activity_main.xml.flat",
+        "source": "com.example.launcher.app-main-27:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-debug-25:\\drawable-nodpi_wallpaper_coast.png.flat",
+        "source": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-main-27:\\drawable-nodpi\\wallpaper_coast.png"
+    },
+    {
+        "merged": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-debug-25:\\drawable_ic_launcher_foreground_ember.xml.flat",
+        "source": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-main-27:\\drawable\\ic_launcher_foreground_ember.xml"
+    }
+]

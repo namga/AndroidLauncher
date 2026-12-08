@@ -1,0 +1,27 @@
+R_DEF: Internal format may change without notice
+local
+color accent
+color black
+color dark_grey
+color grey
+color surface
+color white
+drawable search_background
+id appList
+id appRow
+id clock
+id date
+id hint
+id icon
+id label
+id pinMark
+id search
+layout activity_main
+layout item_app
+string app_name
+string favorite_mark
+string pin_hint
+string search_hint
+string search_icon
+string your_apps
+style Theme.Launcher

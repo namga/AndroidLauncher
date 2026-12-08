@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-release-25:\\layout_item_app.xml.flat",
+        "source": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-main-26:\\layout\\item_app.xml"
+    },
+    {
+        "merged": "com.example.launcher.app-release-25:/layout_item_app.xml.flat",
+        "source": "com.example.launcher.app-main-26:/layout/item_app.xml"
+    },
+    {
+        "merged": "com.example.launcher.app-release-25:/drawable_search_background.xml.flat",
+        "source": "com.example.launcher.app-main-26:/drawable/search_background.xml"
+    },
+    {
+        "merged": "com.example.launcher.app-release-25:/layout_activity_main.xml.flat",
+        "source": "com.example.launcher.app-main-26:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-release-25:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\nguye\\.gradle\\daemon\\9.6.0\\com.example.launcher.app-main-26:\\layout\\activity_main.xml"
+    }
+]
